@@ -1,0 +1,102 @@
+
+[
+  {
+    "id": "moneymate",
+    "name": "MoneyMate Bot",
+    "shortName": "MoneyMate",
+    "platform": "Telegram",
+    "category": "Keuangan Pribadi",
+    "language": "JavaScript",
+    "status": "Active",
+    "createdAt": "2026-12-23",
+    "icon": "₿",
+    "accent": "green",
+    "description": "Bot untuk membantu pencatatan keuangan pribadi melalui chat. Proyek ini dibuat agar aktivitas mencatat pemasukan, pengeluaran, dan saldo terasa lebih praktis.",
+    "summary": "Asisten keuangan pribadi untuk pencatatan sehari-hari.",
+    "features": [
+      "Mencatat pemasukan dan pengeluaran",
+      "Melihat saldo dan riwayat transaksi",
+      "Mengatur saldo awal",
+      "Mengatur ulang data transaksi"
+    ],
+    "commands": [
+      {
+        "command": "setup",
+        "description": "Mengatur saldo awal."
+      },
+      {
+        "command": "resetall",
+        "description": "Mengatur ulang data keuangan."
+      }
+    ],
+    "stack": [
+      "JavaScript",
+      "Cloudflare Workers",
+      "JSON"
+    ],
+    "notes": "Dokumentasi fitur dapat diperbarui sesuai versi bot yang sedang digunakan.",
+    "images": [
+      {
+        "src": "assets/images/moneymate/demo.jpg",
+        "caption": "Tampilan utama MoneyMate Bot"
+      },
+      {
+        "src": "assets/images/moneymate/foto-2.png",
+        "caption": "Contoh pencatatan transaksi"
+      }
+    ],
+    "github": "",
+    "demo": ""
+  },
+  {
+    "id": "whatsapp-utility",
+    "name": "WhatsApp Utility Bot",
+    "platform": "WhatsApp",
+    "category": "Utilitas & Otomasi",
+    "language": "JavaScript",
+    "status": "Active",
+    "createdAt": "2026-12-24",
+    "icon": "✳",
+    "accent": "purple",
+    "description": "Berawal dari saya yang sedang menganggur, jadi saya buat bot ini buat bantu saya ketika sedang lupa atau buat stiker yang saya inginkan.",
+    "summary": "Asisten WhatsApp multifungsi.",
+    "features": [
+      "Reminder dan pengingat terjadwal",
+      "Membuat stiker dari foto",
+      "Membuat stiker dari GIF",
+      "Mendukung beberapa awalan command seperti titik, tanda seru, dan garis miring"
+    ],
+    "commands": [
+      {
+        "command": ".ingatkan",
+        "description": "Mengatur pengingat."
+      },
+      {
+        "command": ".sticker / .s",
+        "description": "Membuat stiker dari media yang dikirim."
+      },
+      {
+        "command": ".ping",
+        "description": "Memeriksa respons bot."
+      }
+    ],
+    "stack": [
+      "JavaScript",
+      "WhatsApp",
+      "Node.js"
+    ],
+    "notes": "Daftar command akan selalu bertambah ketika saya tidak sibuk, hehe.",
+    "images": [
+      {
+        "src": "assets/images/whatsapp-utility/demo.jpg",
+        "caption": "Tampilan WhatsApp Utility Bot"
+      },
+      {
+        "src": "assets/images/whatsapp-utility/foto-2.png",
+        "caption": "Contoh fitur bot"
+      }
+    ],
+    "github": "",
+    "demo": ""
+  }
+]

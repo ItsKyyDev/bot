@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d16">
+  <meta name="description" content="ItsKyy Bot — arsip dan portofolio proyek bot yang pernah dibuat.">
+  <title>ItsKyy Bot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ItsKyy Bot beranda">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>ItsKyy<span class="brand-accent">Bot</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="index.html">Koleksi</a>
+      <a class="nav-link" href="about.html">Tentang</a>
+    </nav>
+    <a class="header-link" href="about.html#contact">Hubungi saya <span aria-hidden="true">↗</span></a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> ARSIP PROYEK PRIBADI</div>
+        <h1>Arsip Semua Bot<br>Yang Saya <span class="gradient-text">Buat.</span></h1>
+        <p class="hero-description">Bot Apa Aja Yang Saya Buat?</p>
+        <a class="primary-button" href="#collection">Lihat koleksi <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-large"></div>
+        <div class="orbit orbit-small"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-bot-card">
+          <div class="hero-card-top"><span class="mini-window-dots"><i></i><i></i><i></i></span><span>ARSIP_BOT.EXE</span></div>
+          <div class="hero-bot-face"><span class="bot-antenna"></span><span class="bot-eye eye-left"></span><span class="bot-eye eye-right"></span><span class="bot-mouth"></span></div>
+          <div class="hero-card-label">BUAT <b>·</b> UJI <b>·</b> KEMBANGKAN</div>
+        </div>
+        <span class="floating-chip chip-one">&lt;/&gt; JavaScript</span>
+        <span class="floating-chip chip-two">✳ Otomasi</span>
+        <span class="floating-chip chip-three">01 — ∞ Proyek</span>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Ringkasan koleksi">
+      <article class="stat-card"><div class="stat-icon purple">▣</div><div><span class="stat-label">Jumlah bot</span><strong class="stat-value" id="totalBots">—</strong></div></article>
+      <article class="stat-card"><div class="stat-icon cyan">⌘</div><div><span class="stat-label">Platform</span><strong class="stat-value" id="totalPlatforms">—</strong></div></article>
+      <article class="stat-card"><div class="stat-icon green">↗</div><div><span class="stat-label">Bot aktif</span><strong class="stat-value" id="activeBots">—</strong></div></article>
+      <article class="stat-card stat-note"><div class="stat-icon orange">✦</div><div><span class="stat-label">Status saat ini</span><strong class="stat-value small-value">Terus berkarya</strong></div></article>
+    </section>
+
+    <section class="collection-section" id="collection">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">ARSIP PROYEK</div>
+          <h2>Koleksi bot<span class="heading-period">.</span></h2>
+          <p class="section-subtitle">Kumpulan proyek, ide, dan berbagai eksperimen otomasi.</p>
+        </div>
+        <div class="collection-count" id="collectionCount">Memuat proyek...</div>
+      </div>
+
+      <div class="collection-toolbar">
+        <div class="filter-list" id="filterList" aria-label="Filter platform">
+          <button class="filter-button active" data-filter="all">Semua</button>
+          <button class="filter-button" data-filter="WhatsApp">WhatsApp</button>
+          <button class="filter-button" data-filter="Discord">Discord</button>
+          <button class="filter-button" data-filter="Telegram">Telegram</button>
+          <button class="filter-button" data-filter="Other">Lainnya</button>
+        </div>
+        <div class="toolbar-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input type="search" id="searchInput" placeholder="Cari bot..." autocomplete="off" aria-label="Cari bot">
+            <kbd>/</kbd>
+          </label>
+          <select class="sort-select" id="sortSelect" aria-label="Urutkan proyek">
+            <option value="newest">Terbaru</option>
+            <option value="oldest">Terlama</option>
+            <option value="az">Nama A–Z</option>
+            <option value="za">Nama Z–A</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid" aria-live="polite">
+        <div class="loading-state"><span class="loader"></span><p>Memuat arsip bot...</p></div>
+      </div>
+      <div class="empty-state hidden" id="emptyState">
+        <div class="empty-icon">⌕</div>
+        <h3>Bot tidak ditemukan</h3>
+        <p>Coba kata kunci atau filter platform yang berbeda.</p>
+        <button class="text-button" id="resetFilters">Atur ulang filter ↗</button>
+      </div>
+    </section>
+
+    <section class="quote-banner">
+      <div class="quote-mark">“</div>
+      <div><p>Setiap proyek berawal dari sebuah eksperimen kecil.</p><span>Terus berkarya. Terus belajar.</span></div>
+      <span class="banner-sparkle">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>ItsKyy<span class="brand-accent">Bot</span></span></a>
+    <span>Dibuat dengan rasa ingin tahu <span class="footer-heart">♥</span></span>
+    <span>© <span id="currentYear"></span> ItsKyy Bot</span>
+  </footer>
+</body>
+</html>

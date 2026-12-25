@@ -1,114 +1,144 @@
-<div align="center">
+# 🤖 BotVault
 
-# ✦ BotVault
+**Personal Bot Portfolio & Archive**
 
-### Personal Bot Archive & Developer Portfolio
+BotVault adalah website portofolio pribadi yang digunakan untuk mendokumentasikan, mengarsipkan, dan menampilkan berbagai proyek bot yang telah saya kembangkan, baik untuk WhatsApp, Telegram, maupun platform lainnya.
 
-Tempat untuk mengarsipkan, mendokumentasikan, dan memamerkan bot yang saya kembangkan — mulai dari WhatsApp, Telegram, Discord, dan proyek lainnya.
-
-![HTML](https://img.shields.io/badge/HTML5- struktur-orange?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-styling-blue?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-yellow?logo=javascript&logoColor=black)
-![Status](https://img.shields.io/badge/Project-Personal%20Portfolio-8b5cf6)
-
-</div>
+Website ini dibuat sebagai tempat untuk menyimpan dokumentasi proyek, memperkenalkan fitur bot, serta menampilkan perjalanan dan hasil eksplorasi saya dalam dunia pemrograman.
 
 ---
 
-## 📌 Tentang BotVault
+## ✨ Features
 
-**BotVault** adalah website portofolio pribadi yang berfungsi sebagai pusat dokumentasi proyek bot. Setiap bot memiliki halaman detail yang berisi deskripsi, fitur, daftar command, teknologi yang digunakan, status pengembangan, serta galeri screenshot.
+- **Bot Collection** — Menampilkan seluruh proyek bot dalam satu tempat.
+- **Bot Details** — Menyediakan informasi lengkap mengenai setiap bot.
+- **Search & Filter** — Memudahkan pencarian bot berdasarkan nama atau platform.
+- **Screenshot Gallery** — Menampilkan dokumentasi visual berupa screenshot setiap bot.
+- **Project Status** — Menampilkan status pengembangan proyek, seperti Active, Development, dan Archived.
+- **Responsive Design** — Tampilan yang menyesuaikan berbagai ukuran layar.
+- **Developer Profile** — Halaman informasi singkat mengenai pengembang.
 
-Website ini dibuat dengan **HTML, CSS, dan JavaScript murni**. Data bot disimpan dalam file JSON sehingga informasi proyek dapat diperbarui tanpa harus mengubah struktur halaman satu per satu.
+---
 
-## ✨ Fitur
+## 📂 Project Collection
 
-- **Dashboard koleksi** — menampilkan daftar bot yang pernah dibuat.
-- **Pencarian dan filter** — membantu menemukan bot berdasarkan nama atau kategorinya.
-- **Halaman detail** — menampilkan deskripsi, fitur, command, teknologi, dan catatan proyek.
-- **Galeri screenshot** — mendukung hingga dua gambar untuk setiap bot, dengan tampilan gambar yang dapat diperbesar.
-- **Status proyek** — membedakan proyek Aktif, Dalam Pengembangan, dan Diarsipkan.
-- **Profil developer** — halaman informasi dan kontak.
-- **Responsif** — dapat dibuka melalui desktop maupun perangkat mobile.
+| Project | Platform | Category | Status |
+|---|---|---|---|
+| MoneyMate Bot | Telegram | Personal Finance | 🟢 Active |
+| WhatsApp Utility Bot | WhatsApp | Utility & Automation | 🟢 Active |
 
-## 🧰 Teknologi
+*Daftar proyek akan terus bertambah seiring dengan pengembangan bot baru.*
 
-| Teknologi | Kegunaan |
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
 |---|---|
-| HTML5 | Struktur halaman website |
-| CSS3 | Tampilan, layout, dan responsivitas |
-| JavaScript | Interaksi, pencarian, filter, dan pemuatan data |
-| JSON | Penyimpanan data koleksi bot |
-| GitHub Pages | Hosting website statis |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layout |
+| JavaScript | Website functionality |
+| JSON | Bot data management |
+| GitHub Pages | Website hosting |
 
-## 📁 Struktur Proyek
+---
+
+## 📁 Project Structure
 
 ```text
 BotVault/
-├── index.html              # Halaman utama dan koleksi bot
-├── bot.html                # Template halaman detail bot
-├── about.html              # Profil developer
+├── index.html
+├── bot.html
+├── about.html
+│
 ├── data/
-│   └── bots.json           # Seluruh data bot
+│   └── bots.json
+│
 ├── css/
-│   └── style.css           # Styling website
+│   └── style.css
+│
 ├── js/
-│   ├── main.js             # Logika halaman utama
-│   └── detail.js           # Logika halaman detail dan galeri
+│   ├── main.js
+│   └── detail.js
+│
 ├── assets/
-│   └── images/             # Screenshot atau gambar bot
-└── README.md               # Dokumentasi proyek
+│   └── images/
+│       ├── moneymate/
+│       └── whatsapp-utility/
+│
+└── README.md
 ```
 
-## 🚀 Menjalankan Secara Lokal
+---
 
-1. Clone repository atau unduh project ini sebagai ZIP.
-2. Buka folder project di Visual Studio Code.
-3. Pastikan ekstensi **Live Server** sudah terpasang.
-4. Klik kanan `index.html`, lalu pilih **Open with Live Server**.
-5. Website akan terbuka di browser.
+## 🚀 Getting Started
 
-> **Catatan:** Jalankan melalui Live Server atau web server lokal lainnya. Website mengambil data dari `data/bots.json` menggunakan `fetch()`, sehingga membuka `index.html` langsung melalui `file://` dapat membuat data tidak termuat.
+### 1. Clone Repository
 
-## ➕ Menambahkan Bot Baru
+```bash
+git clone https://github.com/USERNAME/BotVault.git
+```
 
-Buka `data/bots.json`, lalu tambahkan objek bot baru ke dalam array utama. Pastikan setiap bot memiliki `id` yang unik.
+### 2. Open Project
 
-Contoh template:
+```bash
+cd BotVault
+```
+
+### 3. Run Website
+
+Buka file `index.html` menggunakan browser atau jalankan melalui ekstensi **Live Server** di Visual Studio Code.
+
+---
+
+## ➕ Adding a New Bot
+
+Seluruh informasi bot dikelola melalui file:
+
+```text
+data/bots.json
+```
+
+Tambahkan objek bot baru ke dalam array JSON.
+
+Contoh:
 
 ```json
 {
-  "id": "bot-baru",
-  "name": "Nama Bot",
-  "shortName": "Bot Baru",
+  "id": "my-new-bot",
+  "name": "My New Bot",
+  "shortName": "NewBot",
   "platform": "Discord",
-  "category": "Utilitas",
+  "category": "Utility",
   "language": "JavaScript",
   "status": "Development",
   "createdAt": "2026-12-25",
-  "icon": "✦",
+  "icon": "⚡",
   "accent": "blue",
-  "description": "Deskripsi lengkap tentang bot.",
-  "summary": "Ringkasan singkat bot.",
+  "description": "Deskripsi singkat mengenai bot.",
+  "summary": "Ringkasan fungsi bot.",
   "features": [
-    "Fitur pertama",
-    "Fitur kedua"
+    "Feature pertama",
+    "Feature kedua"
   ],
   "commands": [
     {
-      "command": "/help",
-      "description": "Menampilkan daftar bantuan."
+      "command": ".help",
+      "description": "Menampilkan bantuan."
     }
   ],
-  "stack": ["JavaScript", "Node.js"],
-  "notes": "Catatan tambahan.",
+  "stack": [
+    "JavaScript",
+    "Node.js"
+  ],
+  "notes": "Catatan tambahan mengenai proyek.",
   "images": [
     {
-      "src": "assets/images/bot-baru/foto-1.png",
+      "src": "assets/images/my-new-bot/foto-1.png",
       "caption": "Tampilan utama bot"
     },
     {
-      "src": "assets/images/bot-baru/foto-2.png",
+      "src": "assets/images/my-new-bot/foto-2.png",
       "caption": "Contoh fitur bot"
     }
   ],
@@ -117,74 +147,76 @@ Contoh template:
 }
 ```
 
-**Panduan pengisian:**
+---
 
-- `id` digunakan sebagai identitas bot dan harus unik. Gunakan huruf kecil serta tanda hubung, misalnya `discord-helper`.
-- `status` dapat diisi `Active`, `Development`, atau `Archived`.
-- `accent` digunakan sebagai aksen warna kartu. Pilihan yang tersedia di data awal: `purple`, `green`, `blue`, dan `orange`.
-- `github` dan `demo` dapat diisi URL jika tautannya tersedia. Jika belum ada, biarkan string kosong.
-- Pastikan format JSON valid: gunakan tanda kutip ganda dan jangan menambahkan koma setelah properti terakhir.
+## 🖼️ Adding Screenshots
 
-## 🖼️ Menambahkan atau Mengganti Screenshot
-
-Buat folder berdasarkan `id` bot di dalam `assets/images/`. Contoh:
+Screenshot setiap bot disimpan di dalam folder:
 
 ```text
-assets/
-└── images/
-    ├── moneymate/
-    │   ├── dashboard.png
-    │   └── transaksi.png
-    └── whatsapp-utility/
-        ├── demo.jpg
-        └── reminder.png
+assets/images/
 ```
 
-Kemudian sesuaikan properti `images` pada bot terkait di `data/bots.json`:
+Contoh:
 
-```json
-"images": [
-  {
-    "src": "assets/images/moneymate/dashboard.png",
-    "caption": "Dashboard MoneyMate"
-  },
-  {
-    "src": "assets/images/moneymate/transaksi.png",
-    "caption": "Contoh pencatatan transaksi"
-  }
-]
+```text
+assets/images/
+└── my-new-bot/
+    ├── foto-1.png
+    └── foto-2.png
 ```
 
-Kamu dapat menggunakan satu atau dua gambar. Nama file dan caption bebas diubah, tetapi nilai `src` harus sama persis dengan lokasi file gambar. Gunakan path relatif dari root website.
+Tambahkan lokasi gambar pada properti `images` di `data/bots.json`.
 
-## 🌐 Publikasi dengan GitHub Pages
-
-1. Buat repository baru di GitHub.
-2. Unggah **seluruh isi folder BotVault** ke root repository — bukan folder pembungkusnya. Pastikan `index.html` berada langsung di root.
-3. Buka **Settings → Pages** pada repository.
-4. Pada bagian **Build and deployment**, pilih **Deploy from a branch**.
-5. Pilih branch `main` dan folder `/(root)`, kemudian klik **Save**.
-6. Tunggu proses deployment selesai. URL website akan muncul pada halaman GitHub Pages.
-
-Setiap perubahan yang di-push atau diunggah ke branch dan folder sumber tersebut akan memicu pembaruan website.
-
-## 🔒 Keamanan
-
-Repository GitHub Pages umumnya bersifat publik. **Jangan pernah mengunggah** informasi rahasia seperti:
-
-- Token bot, API key, access token, atau password.
-- File `.env` yang berisi kredensial.
-- File sesi atau kredensial login WhatsApp.
-- QR login, cookie, private key, atau data pribadi pengguna.
-
-Gunakan screenshot yang aman dan pastikan tidak menampilkan nomor telepon, chat pribadi, token, maupun informasi sensitif lainnya.
+Format gambar yang dapat digunakan antara lain PNG, JPG, dan JPEG.
 
 ---
 
-<div align="center">
+## 🌐 Deployment
 
-Dibuat dengan rasa ingin tahu, eksperimen, dan proses belajar. ✨
+BotVault menggunakan **GitHub Pages** untuk hosting website secara gratis.
 
-**BotVault — Every bot has a story.**
+Cara publikasi:
 
-</div>
+1. Upload seluruh isi project ke repository GitHub.
+2. Buka **Settings** pada repository.
+3. Pilih menu **Pages**.
+4. Pada bagian Build and deployment, pilih **Deploy from a branch**.
+5. Pilih branch `main` dan folder `/ (root)`.
+6. Klik **Save**.
+
+Setelah proses deployment selesai, website dapat diakses melalui URL GitHub Pages yang disediakan.
+
+---
+
+## 🔒 Security
+
+BotVault merupakan website statis berbasis frontend.
+
+Jangan menyimpan atau mengunggah informasi sensitif seperti:
+
+- API Token
+- Access Token
+- Bot Credentials
+- Password
+- Private API Keys
+
+Pastikan seluruh informasi sensitif tetap tersimpan di lingkungan server atau konfigurasi privat masing-masing proyek bot.
+
+---
+
+## 👨‍💻 About the Developer
+
+Dibuat dan dikembangkan secara mandiri sebagai bagian dari perjalanan belajar dan eksplorasi di bidang pemrograman, otomasi, dan pengembangan bot.
+
+BotVault akan terus berkembang seiring bertambahnya proyek, eksperimen, dan ide baru.
+
+---
+
+<p align="center">
+
+**Built with ☕ and curiosity.**
+
+*One bot at a time.*
+
+</p>
